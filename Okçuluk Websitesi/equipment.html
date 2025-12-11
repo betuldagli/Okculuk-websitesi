@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" href="icon.png" type="image/png">
+    <title>Okçuluk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="equipment">
+    <header>
+        <div class="theme-switcher mt-2 mt-md-0">
+            <label for="themeSelect" class="d-none d-md-inline"></label>
+            <div class="custom-select-wrapper">
+                <div class="custom-select-icon" id="custom-select-icon">
+                    <i id="current-icon" class="bi bi-brightness-high-fill"></i>
+                </div>
+                <div class="custom-select-menu" id="custom-select-menu">
+                    <div data-value="light" data-icon="bi-brightness-high-fill" class="custom-select-item">
+                        <i class="bi bi-brightness-high-fill"></i> Açık
+                    </div>
+                    <div data-value="dark" data-icon="bi-moon" class="custom-select-item">
+                        <i class="bi bi-moon"></i> Koyu
+                    </div>
+                    <div data-value="black" data-icon="bi-moon-stars" class="custom-select-item">
+                        <i class="bi bi-moon-stars"></i> Siyah
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <a href="index.html" class="logo" style="margin-left: 5.25px; margin-top: 9px;">
+                <img src="icon.png" class="logo">
+            </a>
+
+            <button class="menu-toggle" aria-label="Ana Menü">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="rules.html">Kurallar</a></li>
+                <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                <li><a href="history.html">Tarihçesi</a></li>
+                <li><a href="achievement.html">Başarılarımız</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-nav">
+            <button class="close-menu" aria-label="Menüyü Kapat">
+                <span class="close-icon">&times;</span>
+            </button>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="rules.html">Kurallar</a></li>
+                <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                <li><a href="history.html">Tarihçesi</a></li>
+                <li><a href="achievement.html">Başarılarımız</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </div>
+
+    </header>
+    <main class="fade-in-up" id="equipment-content">
+        <section id="bows-page">
+            <div class="bow-container">
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/klasik-yay-lg.jpg" alt="Olimpik Yay"
+                            style="margin-top: -20px; width: 100%; height: 105%;">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Olimpik Yay</h3>
+                        <p> Olimpik yay, genellikle Olimpiyat oyunlarında kullanılan recurve yay türüdür.
+                            Yüksek hassasiyet ve aerodinamik tasarımı sayesinde profesyonel okçular tarafından tercih
+                            edilir.</p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/makarali-yay-lg.jpg" alt="Makaralı Yay" style="width: 100%; height: 115%;">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Makaralı Yay</h3>
+                        <p> Makaralı yay, makaralar ve pully sistemleri ile güç ve hassasiyeti artıran bir yay türüdür.
+                            Avcılık ve rekabetçi okçulukta yaygın olarak kullanılır.
+                        </p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/arbalest.jpeg" alt="Arbalest Yay">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Arbalest</h3>
+                        <p> Arbalest, bir tür çapraz yaydır. Geleneksel okçulukta kullanılmış olup, yüksek tahribat
+                            gücüne sahiptir.
+                        </p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/yumı.jpg" alt="Yumi Yay">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Yumi</h3>
+                        <p> Yumi, Japon okçuluğunda kullanılan uzun ve eğimli bir yaydır. Hem tarihsel hem de geleneksel
+                            okçulukta önemli bir rol oynar.
+                        </p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/bilesik-yay.jpeg" alt="Bileşik Yay">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Bileşik Yay</h3>
+                        <p>Bileşik yay, genellikle mekanik makaralar ile donatılmıştır. Güç ve hassasiyeti artırır ve
+                            genellikle avcılıkta kullanılır.
+                        </p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/uzun-yay.jpeg" alt="İngiliz Uzun Yayı">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Uzun Yay</h3>
+                        <p> İngiliz uzun yayı, Orta Çağ İngiltere'sinde kullanılan bir yay türüdür. Uzun menzili ve
+                            güçlü çekişi ile tanınır.
+                        </p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/kore-yayı.jpg" alt="Gakgung">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Gakgung</h3>
+                        <p> Gakgung, Kore geleneksel okçuluğunda kullanılan bir yay türüdür. Kompakt yapısı ve yüksek
+                            hassasiyeti ile bilinir.
+                        </p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/geleneksel-yay.jpeg" alt="geleneksel-yay">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Lamine Yay</h3>
+                        <p> Lamine yay, çeşitli malzemelerin katmanlarından üretilir ve esneklik ile dayanıklılığı
+                            artırır. Genellikle geleneksel okçulukta kullanılır.
+                        </p>
+                    </div>
+                </div>
+                <div class="bow-card">
+                    <div class="bow-front">
+                        <img src="img/mogol-yayı.jpg" alt="Moğol Yayı">
+                    </div>
+                    <div class="bow-back">
+                        <h3>Moğol Yayı</h3>
+                        <p> Moğol yayları, savaşlarda ve avcılıkta kullanılan geleneksel Asya yaylarıdır. Kompakt ve
+                            güçlüdür, hızlı ok atışları sağlar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </section>
+
+
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-social">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+                    <i class="bi bi-twitter"></i>
+                </a>
+            </div>
+            <div class="footer-contact">
+                <p><strong>İletişim Bilgileri:</strong></p>
+                <p>Email: info@example.com</p>
+                <p>Telefon: +90 123 456 7890</p>
+                <p>Adres: Örnek Mahallesi, Örnek Sokak No:1, İstanbul</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

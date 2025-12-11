@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="icon.png" type="image/png">
+    <title>Okçuluk</title>
+</head>
+
+<body class="bg-light text-dark" id="rules">
+    <header class="bg-warning text-white py-3">
+        <div class="container">
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+                <div class="theme-switcher mt-2 mt-md-0">
+                    <label for="themeSelect" class="d-none d-md-inline"></label>
+                    <div class="custom-select-wrapper" style="margin-top: -5px; margin-right: -5px;">
+                        <div class="custom-select-icon" id="custom-select-icon">
+                            <i id="current-icon" class="bi bi-brightness-high-fill"></i>
+                        </div>
+                        <div class="custom-select-menu" id="custom-select-menu">
+                            <div data-value="light" data-icon="bi-brightness-high-fill" class="custom-select-item">
+                                <i class="bi bi-brightness-high-fill"></i> Açık
+                            </div>
+                            <div data-value="dark" data-icon="bi-moon" class="custom-select-item">
+                                <i class="bi bi-moon"></i> Koyu
+                            </div>
+                            <div data-value="black" data-icon="bi-moon-stars" class="custom-select-item">
+                                <i class="bi bi-moon-stars"></i> Siyah
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="icon.png" class="logo">
+                </a>
+
+                <button class="menu-toggle" aria-label="Ana Menü">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-links" style="margin-top: -10px; margin-right: -5px;">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="rules.html">Kurallar</a></li>
+                    <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                    <li><a href="history.html">Tarihçesi</a></li>
+                    <li><a href="achievement.html">Başarılarımız</a></li>
+                    <li><a href="contact.html">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-nav">
+                <button class="close-menu" aria-label="Menüyü Kapat">
+                    <span class="close-icon">&times;</span>
+                </button>
+                <ul class="mobile-nav-links">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="rules.html">Kurallar</a></li>
+                    <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                    <li><a href="history.html">Tarihçesi</a></li>
+                    <li><a href="achievement.html">Başarılarımız</a></li>
+                    <li><a href="contact.html">İletişim</a></li>
+                </ul>
+            </div>
+
+    </header>
+
+    <main class="container my-4" id="rules-content">
+        <section id="rules-page">
+            <div class="grid text-center fade-in-up">
+                <!-- Okçuluğun Kuralları -->
+                <div class="rules-category">
+                    <h2>Okçuluğun Kuralları</h2>
+                    <h3>1. Oyuncu Kuralları</h3>
+                    <p>
+                        <strong>Katılım:</strong> Olimpiyatlarda okçuluk yapacak sporcular, ulusal okçuluk
+                        federasyonları tarafından seçilmelidir ve Uluslararası Okçuluk Federasyonu
+                        (World Archery) tarafından onaylanmış olmalıdır.
+                    </p>
+                    <p>
+                        <strong>Kıyafet ve Ekipman:</strong> Sporcuların, uluslararası kurallara uygun, standartlaşmış
+                        kıyafetler ve ekipmanlar kullanması gerekir. Formal veya
+                        sponsorluk logoları belli bir boyutun üzerinde olmamalıdır.
+                    </p>
+                    <p>
+                        <strong>Eğitim ve Sertifikasyon:</strong> Sporcular, yetenek ve spor ahlakı açısından yeterli
+                        olmalıdır. Ayrıca, doping testlerine tabi olabilirler.
+                    </p>
+                    <h3>2. Ekipman Kuralları</h3>
+                    <p>
+                        <strong>Yay Türleri:</strong> Olimpiyatlarda kullanılan yay türleri genellikle recurve (eğik)
+                        yaylardır. Compound yaylar olimpiyat okçuluğunda kullanılmaz.
+                    </p>
+                    <p>
+                        <strong>Recurve Yay:</strong> Uluslararası kurallara göre, recurve yaylar belirli malzeme ve
+                        tasarım standartlarına uymalıdır.
+                    </p>
+                    <p>
+                        <strong>Oklar:</strong>
+                        <br>
+                        <strong>Malzeme:</strong> Oklar genellikle karbon fiber, alüminyum veya bunların
+                        kombinasyonlarından yapılır. Uç kısmı (uçu) ve kuyruk kısmı belirli
+                        standartlarda olmalıdır.
+                        <br>
+                        <strong>Uzunluk ve Ağırlık:</strong> Okların uzunluğu ve ağırlığı belirli sınırlamalara tabidir.
+                    </p>
+                    <p>
+                        <strong>Vizörler ve Diğer Aksesuarlar:</strong>
+                        <br>
+                        <strong>Vizör:</strong> Okçunun hedefe daha iyi odaklanabilmesi için kullanılan vizörler belirli
+                        standartlara uygun olmalıdır.
+                        <br>
+                        <strong>Stabilizatörler:</strong> Yayın denge ve titreşimlerini kontrol etmek için kullanılan
+                        stabilizatörler belirli boyut ve ağırlık sınırlamalarına tabi
+                        olabilir.
+                    </p>
+                    <p>
+                        <strong>Güvenlik Ekipmanları:</strong>
+                        <br>
+                        <strong>Parmak Kalkanı:</strong> Okçunun parmaklarını koruyan kalkanlar.
+                        <br>
+                        <strong>Kol Kalkanı:</strong> Okçunun kolunu koruyan kalkanlar.
+                        <br>
+                        <strong>El Yüzüğü ve Koruyucular:</strong> Ek güvenlik ve rahatlık için çeşitli koruyucular
+                        kullanılabilir.
+                    </p>
+                </div>
+
+                <!-- Okçuluk Sporunun Kuralları -->
+                <div class="rules-category">
+                    <h2>Okçuluk Sporunun Kuralları</h2>
+                    <h3>1. Hedefleme ve Mesafe</h3>
+                    <p>
+                        <strong>Hedef:</strong> Olimpiyatlarda, 70 metre mesafede standart bir hedef kullanılır. Hedefin
+                        merkezinde 10 puanlık bir alan bulunur.
+                        <br>
+                        <strong>Hedef Çapı:</strong> 122 cm çapında bir hedef kılavuzu kullanılır.
+                    </p>
+                    <h3>2. Atış Sırası</h3>
+                    <p>
+                        <strong>Tekrar Atış:</strong> Her okçunun belirli bir süre içinde (genellikle 4 dakikada 6 ok)
+                        atış yapması gerekir.
+                        <br>
+                        <strong>Sıra:</strong> Yarışmalarda her okçunun sırası gelmeden önce diğer okçuların atışlarını
+                        beklemesi gerekir.
+                    </p>
+                    <h3>3. Skorlama</h3>
+                    <p>
+                        <strong>Puanlama:</strong> Atışlar, hedefin merkezine ne kadar yakın olduğuna göre puanlanır.
+                        Merkezdeki 10 puanlık alan en yüksek puanı sağlar.
+                        <br>
+                        <strong>Eşitlik:</strong> Puanların eşit olduğu durumlarda, son atışlar dikkate alınabilir veya
+                        ek turlar yapılabilir.
+                    </p>
+                    <h3>4. Kural İhlalleri ve Ceza</h3>
+                    <p>
+                        <strong>İhlaller:</strong> Kurallara uymama durumunda, okçuların puanları düşürülebilir veya
+                        diskalifiye edilebilirler.
+                        <br>
+                        <strong>Güvenlik Kuralları:</strong> Güvenlik kurallarına uymama, ciddi cezalarla
+                        sonuçlanabilir.
+                    </p>
+                    <h3>5. Genel Kurallar</h3>
+                    <p>
+                        <strong>Oyun Süresi:</strong> Maçlar genellikle belirli bir süre zarfında tamamlanır. Özellikle
+                        eleme turları ve final maçlarında süreler, düzenlenmiş
+                        kurallara göre belirlenir.
+                        <br>
+                        <strong>Maç Formatı:</strong> Olimpiyat okçuluğunda genellikle bireysel ve takım yarışmaları
+                        yapılır. Bireysel yarışmalar ve elemeler, genel kurallara
+                        göre oynanır.
+                    </p>
+                    <p>
+                        Olimpiyat okçuluğu, hem yüksek teknik bilgi hem de yoğun konsantrasyon gerektiren bir spor
+                        dalıdır. Bu kurallara uymak, sporcuların adil ve eşit bir
+                        ortamda yarışmasını sağlar.
+                    </p>
+                </div>
+
+                <!-- Ekipman Kuralları -->
+                <div class="rules-category">
+                    <h2>Ekipman Kuralları</h2>
+                    <h3>1. Yay Türleri</h3>
+                    <p>
+                        Olimpiyatlarda kullanılan yay türleri genellikle recurve (eğik) yaylardır. Compound yaylar
+                        olimpiyat okçuluğunda kullanılmaz.
+                    </p>
+                    <h3>2. Recurve Yay</h3>
+                    <p>
+                        Uluslararası kurallara göre, recurve yaylar belirli malzeme ve tasarım standartlarına uymalıdır.
+                    </p>
+                    <h3>3. Oklar</h3>
+                    <p>
+                        <strong>Malzeme:</strong> Oklar genellikle karbon fiber, alüminyum veya bunların
+                        kombinasyonlarından yapılır. Uç kısmı (uçu) ve kuyruk kısmı belirli
+                        standartlarda olmalıdır.
+                        <br>
+                        <strong>Uzunluk ve Ağırlık:</strong> Okların uzunluğu ve ağırlığı belirli sınırlamalara tabidir.
+                    </p>
+                    <h3>4. Vizörler ve Diğer Aksesuarlar</h3>
+                    <p>
+                        <strong>Vizör:</strong> Okçunun hedefe daha iyi odaklanabilmesi için kullanılan vizörler belirli
+                        standartlara uygun olmalıdır.
+                        <br>
+                        <strong>Stabilizatörler:</strong> Yayın denge ve titreşimlerini kontrol etmek için kullanılan
+                        stabilizatörler belirli boyut ve ağırlık sınırlamalarına
+                        tabi olabilir.
+                    </p>
+                    <h3>5. Güvenlik Ekipmanları</h3>
+                    <p>
+                        <strong>Parmak Kalkanı:</strong> Okçunun parmaklarını koruyan kalkanlar.
+                        <br>
+                        <strong>Kol Kalkanı:</strong> Okçunun kolunu koruyan kalkanlar.
+                        <br>
+                        <strong>El Yüzüğü ve Koruyucular:</strong> Ek güvenlik ve rahatlık için çeşitli koruyucular
+                        kullanılabilir.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-social">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+                    <i class="bi bi-twitter"></i>
+                </a>
+            </div>
+            <div class="footer-contact">
+                <p><strong>İletişim Bilgileri:</strong></p>
+                <p>Email: info@example.com</p>
+                <p>Telefon: +90 123 456 7890</p>
+                <p>Adres: Örnek Mahallesi, Örnek Sokak No:1, İstanbul</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

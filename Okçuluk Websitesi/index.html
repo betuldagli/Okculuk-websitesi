@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="icon.png" type="image/png">
+    <title>Okçuluk</title>
+</head>
+
+<body class="text-bg-secondary p-3">
+
+    <header class="bg-warning text-white py-3">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+                <div class="theme-switcher mt-2 mt-md-0">
+                    <label for="themeSelect" class="d-none d-md-inline" id="label"></label>
+                    <div class="custom-select-wrapper" style="margin-top: -5px; margin-right: -5px;">
+                        <div class="custom-select-icon" id="custom-select-icon">
+                            <i id="current-icon" class="bi bi-brightness-high-fill"></i>
+                        </div>
+                        <div class="custom-select-menu" id="custom-select-menu">
+                            <div data-value="light" data-icon="bi-brightness-high-fill" class="custom-select-item">
+                                <i class="bi bi-brightness-high-fill"></i> Açık
+                            </div>
+                            <div data-value="dark" data-icon="bi-moon" class="custom-select-item">
+                                <i class="bi bi-moon"></i> Koyu
+                            </div>
+                            <div data-value="black" data-icon="bi-moon-stars" class="custom-select-item">
+                                <i class="bi bi-moon-stars"></i> Siyah
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <nav class="navbar">
+                <!-- HTML -->
+                <a href="index.html" class="logo">
+                    <img src="icon.png" class="logo">
+                </a>
+
+                <button class="menu-toggle" aria-label="Ana Menü">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-links" style="margin-top: -10px; margin-right: -5px;">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="rules.html">Kurallar</a></li>
+                    <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                    <li><a href="history.html">Tarihçesi</a></li>
+                    <li><a href="achievement.html">Başarılarımız</a></li>
+                    <li><a href="contact.html">İletişim</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-nav">
+                <button class="close-menu" aria-label="Menüyü Kapat">
+                    <span class="close-icon">&times;</span>
+                </button>
+                <ul class="mobile-nav-links">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="rules.html">Kurallar</a></li>
+                    <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                    <li><a href="history.html">Tarihçesi</a></li>
+                    <li><a href="achievement.html">Başarılarımız</a></li>
+                    <li><a href="contact.html">İletişim</a></li>
+                </ul>
+            </div>
+
+    </header>
+
+    <main class="container my-4" id="main">
+        <article id="index-content" class="text-center mb-4">
+            <div id="first-div">
+                <h2 class="fade-in-up">Okçuluk Nedir?</h2>
+                <p class="fade-in-up">Okçuluk, tarihsel olarak avcılık ve dövüş için kullanılmış, kökeni insanoğlunun
+                    avcılık günlerine dayanan ve oku bir yay aracılığıyla hedefe göndermeyi amaçlayan spor dalıdır. Eski
+                    zamanlarda avlanmak ve saldırmak gibi amaçlarla kullanılmıştır. Okçuluk, insanlık tarihiyle iç içe
+                    gelişen köklü bir spor dalıdır. Ahşaptan yapılan ilk örneklerin zamanla aşındığı için en eski
+                    örnekler
+                    yalnızca 10-15 bin yıl öncesine tarihlenebilmektedir. Ancak mevcut veriler ve tahminlere göre ok ve
+                    yay,
+                    yaklaşık 50-100 bin yıl önce ortaya çıkmış ve zamanla geliştirilmiştir. İnsanlar, ok ve yay
+                    aracılığıyla
+                    hem avcılık hem de savaşta etkili olmuş ve bu silahlar çeşitli uygarlıklar tarafından sürekli olarak
+                    iyileştirilmiştir.</p>
+            </div>
+            <div id="second-div">
+                <div class="pimg">
+                    <p class="fade-in-up">Türklerde okçuluğun ilk izlerine M.Ö. 5000 yıllarında rastlanır. Oğuzlar
+                        döneminde
+                        okçulukla ilgili kurallar konulmuş ve uygulanmıştır. Eski Türklerde ok, milli bir silah olarak
+                        kabul
+                        edilmiştir. Türk kavimleri boyunca Sümerler, Elamlar, Akkadlar, İskitler, Hunlar, Avarlar ve
+                        Hititler
+                        gibi çeşitli medeniyetler okçuluğa ilgi göstermiş ve bu ilgi en parlak dönemini Osmanlılar
+                        döneminde
+                        yaşamıştır. Osmanlı döneminde, okçuluğun ciddi bir şekilde ele alınması ve standart hale
+                        getirilmesi
+                        Fatih Sultan Mehmet’in emriyle başlamıştır. Bu dönemde, okçuların yetiştirilmesi ve eğitimi
+                        devlet
+                        seviyesinde ele alınmış ve Okçular Tekkesi kurulmuştur.</p>
+                    <img src="img/turklerde-okculuk.jpeg" id="turklerde-okculuk" class="mb-3" alt="Türklerde Okçuluk">
+                </div>
+
+                <p class="fade-in-up">İslam'da, Enfal Suresi 17. Ayette "(Ok) attığın zaman da sen atmadın, fakat Allah
+                    attı" ifadesi geçmektedir. Bu ve benzeri sebeplerle okçuluk İslam'da sünnet olarak kabul edilmiş ve
+                    Osmanlı döneminde büyük bir önem kazanmıştır. Günümüzde okçuluk, klasik ve makaralı okçuluk olarak
+                    ulusal ve uluslararası müsabakalarda standartlara kavuşturulmuş ve dünya genelinde yaygınlaşmıştır.
+                    Olimpiyatlarda yalnızca klasik okçuluk yer almakta olup, diğer disiplinler arasında hedef okçuluğu,
+                    arazi okçuluğu (3D archery ve field archery), ve avcılık okçuluğu gibi alanlar bulunmaktadır.
+                    Uluslararası alanda okçuluk terimi İngilizce "archery" olarak bilinir ve bu kelimenin kökeni Latince
+                    "arcus" kelimesine dayanmaktadır.</p>
+                <h3 class="fade-in-up">Atlı Okçuluk</h3>
+                <div class="pimg">
+                    <img src="img/atli-okcu.jpg" id="atokcu" class="mb-3" alt="Atlı Okçuluk" style="z-index: 10000;">
+                    <p class="fade-in-up">Atlı okçu, yayı olan ve at sürerken atış yapabilen bir süvaridir. Okçuluk kimi
+                        zaman
+                        çeşitli binek hayvanlarının sırtında yapılmıştır. Geniş açık alanlarda, avlanma, sürüleri koruma
+                        ve
+                        muharebe için kullanılan başarılı bir teknikti. Antik ve Orta Çağ döneminde Avrasya
+                        göçebelerinin yanı
+                        sıra İran halkları (Alanlar, İskitler, Sarmatlar, Partlar, Sasani Persleri) ve antik çağlarda
+                        Hintler,
+                        Orta Çağ'da Macarlar, Moğollar, Çinliler ve Türk halklarının belirleyici bir özelliğiydi. Bu
+                        halkların
+                        genişlemesiyle uygulama Doğu Avrupa'ya (Sarmatyalılar ve Hunlar aracılığıyla), Mezopotamya'ya ve
+                        Doğu
+                        Asya'ya da yayıldı. At okçuluğu, Güney Amerika pampaları ve Kuzey Amerika bozkır halkları
+                        arasında ayrı
+                        ayrı gelişirken; Komançiler özellikle yetenekliydi.</p>
+                </div>
+
+
+
+            </div>
+            <div id="third-div">
+                <h3 class="fade-in-up">Geleneksel Okçuluk Nedir?</h3>
+                <p class="fade-in-up">Geleneksel okçuluk, belirli bir bölgede yaşayan insanların kendi kültürleri ve
+                    yaşamları neticesinde ortaya çıkan okçuluk kültürüdür. Bu kültür uzun bir tarihsel süreç sonunda
+                    ortaya
+                    çıkmıştır. Geleneksel okçuluk her ülkede kendi ismiyle anılır. Örneğin; Türk Okçuluğu, İngiliz
+                    Okçuluğu,
+                    Macar Okçuluğu gibi. Geleneksel okçuluğun yapıldığı ülkelerin kendine has ok ve yayları vardır. Bu
+                    okçuluk ekipmanları da yapıldığı ülkelerin ismini alır. Geleneksel yaylar, bulunduğu ülkenin ya da
+                    coğrafi koşulların durumuna göre üretilmiştir. Örneğin; Türk yayı kısa ve sertken, Japon yayı uzun
+                    ve
+                    yumuşaktır.</p>
+
+                <h3 class="fade-in-up">Modern Okçuluk Nedir?</h3>
+                <p class="fade-in-up">Modern okçuluk, geleneksel okçuluğun günümüz teknolojisi ve yöntemleriyle
+                    birleştiği
+                    bir spor ve rekreasyon faaliyetidir. Hem amatör hem de profesyonel seviyede çeşitli yarışma ve
+                    turnuvalar içerir. Olimpiyatlar ve dünya şampiyonaları gibi büyük etkinliklerde de yer alır. Modern
+                    okçulukta kullanılan yay türleri arasında recurve yaylar, compound yaylar ve uzun yaylar bulunur.
+                    Her
+                    bir türün avantajları ve kullanım alanları vardır. Modern okçuluk, geleneksel bir sporun modern
+                    teknoloji ve yöntemlerle birleşimi olarak, hem sporcular hem de hobi olarak ilgilenenler için
+                    dinamik ve
+                    zengin bir deneyim sunar. Bu spor dalı, hem fiziksel hem de zihinsel becerileri geliştiren, son
+                    derece
+                    odaklanma ve disiplin gerektiren bir etkinliktir.</p>
+            </div>
+
+
+
+        </article>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-social">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+                    <i class="bi bi-twitter"></i>
+                </a>
+            </div>
+            <div class="footer-contact">
+                <p><strong>İletişim Bilgileri:</strong></p>
+                <p>Email: info@example.com</p>
+                <p>Telefon: +90 123 456 7890</p>
+                <p>Adres: Örnek Mahallesi, Örnek Sokak No:1, İstanbul</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="icon.png" type="image/png">
+    <title>Okçuluk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="contact">
+    <header>
+
+        <div class="theme-switcher mt-2 mt-md-0">
+            <label for="themeSelect" class="d-none d-md-inline"></label>
+            <div class="custom-select-wrapper">
+                <div class="custom-select-icon" id="custom-select-icon">
+                    <i id="current-icon" class="bi bi-brightness-high-fill"></i>
+                </div>
+                <div class="custom-select-menu" id="custom-select-menu">
+                    <div data-value="light" data-icon="bi-brightness-high-fill" class="custom-select-item">
+                        <i class="bi bi-brightness-high-fill"></i> Açık
+                    </div>
+                    <div data-value="dark" data-icon="bi-moon" class="custom-select-item">
+                        <i class="bi bi-moon"></i> Koyu
+                    </div>
+                    <div data-value="black" data-icon="bi-moon-stars" class="custom-select-item">
+                        <i class="bi bi-moon-stars"></i> Siyah
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <a href="index.html" class="logo" style="margin-left: 5.25px; margin-top: 9px;">
+                <img src="icon.png" class="logo">
+            </a>
+
+            <button class="menu-toggle" aria-label="Ana Menü">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="rules.html">Kurallar</a></li>
+                <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                <li><a href="history.html">Tarihçesi</a></li>
+                <li><a href="achievement.html">Başarılarımız</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-nav">
+            <button class="close-menu" aria-label="Menüyü Kapat">
+                <span class="close-icon">&times;</span>
+            </button>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="rules.html">Kurallar</a></li>
+                <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                <li><a href="history.html">Tarihçesi</a></li>
+                <li><a href="achievement.html">Başarılarımız</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </div>
+
+    </header>
+    <main id="contact-content" class="contact">
+        <section id="contact-form" class="container my-5">
+            <form action="submit_form.php" method="post" class="form-container ">
+                <div class="mb-3">
+                    <label for="name" class="form-label">
+                        <i class="fas fa-user"></i>
+                    </label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Adınızı girin" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">
+                        <i class="fas fa-envelope"></i>
+                    </label>
+                    <input type="email" id="email" name="email" class="form-control"
+                        placeholder="E-posta adresinizi girin" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">
+                        <i class="fas fa-comment-dots"></i>
+                    </label>
+                    <textarea id="message" name="message" rows="4" class="form-control" placeholder="Mesajınızı yazın"
+                        required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Gönder</button>
+            </form>
+        </section>
+
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-social">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+                    <i class="bi bi-twitter"></i>
+                </a>
+            </div>
+            <div class="footer-contact">
+                <p><strong>İletişim Bilgileri:</strong></p>
+                <p>Email: info@example.com</p>
+                <p>Telefon: +90 123 456 7890</p>
+                <p>Adres: Örnek Mahallesi, Örnek Sokak No:1, İstanbul</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

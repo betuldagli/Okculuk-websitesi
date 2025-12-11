@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="icon" href="icon.png" type="image/png">
+    <title>Okçuluk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="achievement">
+    <header style="height: 110px; padding-top: 27px;">
+
+
+        <div class="theme-switcher mt-2 mt-md-0" style="padding-top: 17px; ">
+            <label for="themeSelect" class="d-none d-md-inline"></label>
+            <div class="custom-select-wrapper" style="margin-top: -1px; margin-right: -3px;">
+                <div class="custom-select-icon" id="custom-select-icon">
+                    <i id="current-icon" class="bi bi-brightness-high-fill"></i>
+                </div>
+                <div class="custom-select-menu" id="custom-select-menu">
+                    <div data-value="light" data-icon="bi-brightness-high-fill" class="custom-select-item">
+                        <i class="bi bi-brightness-high-fill"></i> Açık
+                    </div>
+                    <div data-value="dark" data-icon="bi-moon" class="custom-select-item">
+                        <i class="bi bi-moon"></i> Koyu
+                    </div>
+                    <div data-value="black" data-icon="bi-moon-stars" class="custom-select-item">
+                        <i class="bi bi-moon-stars"></i> Siyah
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <a href="index.html" class="logo" style="margin-top: -17px; margin-left: 5.25px;">
+                <img src="icon.png" class="logo">
+            </a>
+
+            <button class="menu-toggle" aria-label="Ana Menü">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links" style="margin-top: -27px;" id="achievement-link">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="rules.html">Kurallar</a></li>
+                <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                <li><a href="history.html">Tarihçesi</a></li>
+                <li><a href="achievement.html">Başarılarımız</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <div class="mobile-nav">
+            <button class="close-menu" aria-label="Menüyü Kapat">
+                <span class="close-icon">&times;</span>
+            </button>
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="rules.html">Kurallar</a></li>
+                <li><a href="equipment.html">Yay Çeşitleri</a></li>
+                <li><a href="history.html">Tarihçesi</a></li>
+                <li><a href="achievement.html">Başarılarımız</a></li>
+                <li><a href="contact.html">İletişim</a></li>
+            </ul>
+        </div>
+
+    </header>
+    <main id="achievement-content">
+        <section id="achievement-page" class="fade-in-up">
+            <article>
+                <div id="carouselExampleCaptions" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                            aria-label="Slide 4"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" id="photo1">
+                            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="1200"
+                                height="600" xmlns="http://www.w3.org/2000/svg" role="img"
+                                aria-label="Placeholder: First slide" preserveAspectRatio="xMidYMid slice"
+                                focusable="false">
+                                <title>Mete Gazoz</title>
+
+                                <image x="0" y="0" width="100%" height="100%" style="background-color: transparent;"
+                                    href="img/mete-gazoz.jpg"></image>
+                            </svg>
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Altın madalya</h5>
+                                <p>Yeni tip koronavirüs salgını nedeniyle 2021 yılında yapılan oyunlarda, erkekler
+                                    klasik yay finalinde İtalyan Mauro Nespoli'yi<br> 6-4 yenen milli okçu Mete Gazoz,
+                                    altın
+                                    madalya kazandı.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" id="photo2">
+                            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="1200"
+                                height="600" xmlns="http://www.w3.org/2000/svg" role="img"
+                                aria-label="Placeholder: Second slide" preserveAspectRatio="xMidYMid slice"
+                                focusable="false">
+                                <title>Elif Berra Gökkır</title>
+
+                                <image x="0" y="0" width="100%" height="100%" href="img/oyuncular1.jpeg"></image>
+                            </svg>
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Elif Berra Gökkır 2024 Paris Olimpiyatlarında</h5>
+                                <p> Almanya'nın Essen kentinde yapılan Okçuluk Avrupa Kıtası Olimpiyat Elemeleri'nde
+                                    bronz madalya<br> kazanarak Paris 2024'e kota elde eden 17 yaşındaki milli okçu, ilk
+                                    kez
+                                    olimpiyatlarda mücadele etti.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" id="photo3">
+                            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="1200"
+                                height="600" xmlns="http://www.w3.org/2000/svg" role="img"
+                                aria-label="Placeholder: Third slide" preserveAspectRatio="xMidYMid slice"
+                                focusable="false">
+                                <title>Milli takımımız</title>
+                                <image x="0" y="0" width="100%" height="100%" href="img/oyuncular2.jpeg"></image>
+                            </svg>
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Çeyrek Finaldeyiz</h5>
+                                <p>Paris 2024 Olimpiyat Oyunları'nda Mete Gazoz, Ulaş Berkim Tümer ve Muhammed Abdullah
+                                    Yıldırmış'tan oluşan <br>Erkek Okçuluk Milli Takımımız, son 16 turunda Kolombiya'yı
+                                    beraberlik atışları sonrasında 5-4 yenerek çeyrek finale yükseldi.</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item" id="photo4">
+                            <svg class="bd-placeholder-img bd-placeholder-img-lg d-block w-100" width="1200"
+                                height="600" xmlns="http://www.w3.org/2000/svg" role="img"
+                                aria-label="Placeholder: Fourth slide" preserveAspectRatio="xMidYMid slice"
+                                focusable="false">
+                                <title>Milli takımımız</title>
+
+                                <image x="0" y="0" width="100%" height="100%" href="img/oyuncular3.jpeg"></image>
+                            </svg>
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>2024 Olimpiyatlarında ilk madalya</h5>
+                                <p>Mete Gazoz, Ulaş Berkim Tümer ve Muhammed Abdullah Yıldırmış'tan oluşan Klasik Yay
+                                    Erkek Milli Takımı, Çin’i 6-2 mağlup<br> ederek bronz madalya kazandı. Böylece
+                                    Türkiye
+                                    takım olarak olimpiyat tarihinde ilk madalyayı aldı.</p>
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="prev" style="width: 55%;">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="next" style="width: 55%;">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+            <br>
+            <div class="card fade-in">
+                <img src="img/mete-gazoz.jpg" class="card-img-top" alt="Mete Gazoz">
+                <div class="card-body">
+                    <h5 class="card-title">Altın madalya</h5>
+                    <p class="card-text">Yeni tip koronavirüs salgını nedeniyle 2021 yılında yapılan oyunlarda, erkekler
+                        klasik yay finalinde İtalyan Mauro Nespoli'yi 6-4 yenen milli okçu Mete Gazoz, altın madalya
+                        kazandı.</p>
+                    <a href="#" class="btn btn-primary" data-slide-to="0">Git</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/oyuncular1.jpeg" class="card-img-top" alt="Elif Berra Gökkır">
+                <div class="card-body">
+                    <h5 class="card-title">Elif Berra Gökkır</h5>
+                    <p class="card-text">Milli okçu Elif Berra Gökkır, Paris 2024 Olimpiyat Oyunları'nın sıralama
+                        atışlarında 671 puanla kariyerinin ve Türkiye'nin kadınlarda olimpiyat tarihinin en iyi
+                        derecesini yaparak 5. oldu.</p>
+                    <a href="#" class="btn btn-primary" data-slide-to="1">Git</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/oyuncular2.jpeg" class="card-img-top" alt="Milli takımımız çeyrek finalde">
+                <div class="card-body">
+                    <h5 class="card-title">Milli takımımız çeyrek finalde</h5>
+                    <p class="card-text">Les Invalides'te gerçekleştirilen müsabakalarda milli takım Kolombiya'yla
+                        karşılaştı. İlk seti kaybeden milliler daha sonra üst üste 2 set kazanarak 4-2 öne geçti. Skoru
+                        5-4 yaparak çeyrek finale yükseldi.</p>
+                    <a href="#" class="btn btn-primary" data-slide-to="2">Git</a>
+                </div>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/oyuncular3.jpeg" class="card-img-top" alt="Bronz madalya">
+                <div class="card-body">
+                    <h5 class="card-title">Bronz madalya</h5>
+                    <p class="card-text">Klasik Yay Erkek Milli Takımı, bronz madalya karşılaşmasında Çin ile karşı
+                        karşıya geldi. Milli Takım, üçüncülük maçında Çin'i mağlup ederek bronz madalya kazandı ve
+                        Türkiye'nin Paris 2024'teki ilk madalyasını getirdi.</p>
+                    <a href="#" class="btn btn-primary" data-slide-to="3">Git</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-social">
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+                    <i class="bi bi-twitter"></i>
+                </a>
+            </div>
+            <div class="footer-contact">
+                <p><strong>İletişim Bilgileri:</strong></p>
+                <p>Email: info@example.com</p>
+                <p>Telefon: +90 123 456 7890</p>
+                <p>Adres: Örnek Mahallesi, Örnek Sokak No:1, İstanbul</p>
+            </div>
+        </div>
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>
